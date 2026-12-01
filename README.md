@@ -14,7 +14,6 @@ The assistant finds the best article, answers with **1 or 2 sentences copied fro
 | `run_eval.py` | The judges, the metrics, and the one command that evaluates the 40 questions |
 | `tests.py` | 8 automated tests |
 | `README.md` | This file: how to run, results, choices, failure analysis |
-| `DESIGN.md` | The one-page design note, with the Limits section |
 | `kb/`, `eval.jsonl` | The provided data, not modified |
 
 **Requirements:** Python 3.9 or newer. **Nothing to install**: only the standard library is used. No API key, no account, no network.
@@ -165,7 +164,6 @@ search was right and only the refusal rule failed.
 - **The refusal threshold is fragile**: 4 of the 5 unanswerable questions are at 0.27–0.35, close to 0.40.
 - **The keyword judge** can be too strict (exact phrase) or too easy (a keyword in the wrong sentence still counts).
 
-More, with what I would do next, in the Limits section of [DESIGN.md](DESIGN.md).
 
 ## Notes on the data
 
